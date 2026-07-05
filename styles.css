@@ -995,6 +995,10 @@ ul, ol {
         display: none;
     }
 
+    .nav-close-label {
+        display: none;
+    }
+
     /* Show inline nav */
     .site-nav {
         position: static;
