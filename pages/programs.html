@@ -1,22 +1,30 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Programs — Neighborhood Action for Change</title>
+    <meta name="description" content="Explore NAC's environmental programs including solar energy, recycling, tree planting, water projects, and climate education.">
     <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
     <div class="page">
         <header class="site-header">
             <div class="site-brand">
-                <img src="../assets/logo.png" alt="Neighborhood Action for Change logo">
-                <div>
+                <img src="../assets/logo.png" alt="NAC Logo">
+                <div class="site-brand-text">
                     <h1>Neighborhood Action for Change</h1>
-                    <p>Community-led programs for safer, stronger neighborhoods.</p>
+                    <p>Community-led environmental programs</p>
                 </div>
             </div>
-            <nav class="site-nav">
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="site-nav" aria-label="Main navigation">
+                <label for="nav-toggle" class="nav-close-label" aria-label="Close menu"></label>
                 <a href="../index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="programs.html" class="active">Programs</a>
@@ -25,68 +33,124 @@
                 <a href="donate.html">Donate</a>
                 <a href="contact.html">Contact</a>
             </nav>
+            <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
         </header>
 
-        <section class="hero">
-            <div>
-                <h2>Projects and programs that strengthen our neighborhood.</h2>
-                <p>We create programs that are practical, inclusive, and centered on the needs of local residents.</p>
-            </div>
-            <div class="hero-aside card-small">
-                <h3>Program brief</h3>
-                <p>View our strategy and focus areas in the neighborhood action brief.</p>
-            </div>
-        </section>
+        <main>
+            <section class="hero">
+                <div>
+                    <h2>Our Programs &amp; Projects</h2>
+                    <p>We run practical, community-centered programs addressing environmental sustainability, clean energy, waste management, and climate education across the Western Region.</p>
+                </div>
+                <aside class="hero-aside">
+                    <h3>6 Active Programs</h3>
+                    <p>Each project is locally led, transparent in reporting, and designed for long-term neighborhood impact.</p>
+                </aside>
+            </section>
 
-        <section class="section">
-            <h2 class="section-title">Current programs</h2>
-            <div class="grid grid-3">
-                <div class="card">
-                    <h3>Neighborhood wellness</h3>
-                    <p>Health outreach sessions, wellbeing clinics, and resources for families in need.</p>
-                </div>
-                <div class="card">
-                    <h3>Safety and outreach</h3>
-                    <p>Community patrol coordination, safety workshops, and support for local youth.</p>
-                </div>
-                <div class="card">
-                    <h3>Learning and mentorship</h3>
-                    <p>Tutoring, skills classes, and mentorship opportunities for students and adults.</p>
-                </div>
-            </div>
-        </section>
+            <section class="section">
+                <h2 class="section-title">Current Projects</h2>
+                <div class="grid grid-3">
+                    <!-- Project 1 -->
+                    <article class="card">
+                        <div class="card-image">Solar Panel Installation</div>
+                        <h3>Solar for Schools</h3>
+                        <p>Installing off-grid solar systems in under-resourced primary and junior high schools, reducing energy costs by up to 60% and providing hands-on renewable energy education for students.</p>
+                        <div class="card-meta">
+                            <span>📍 Sekondi-Takoradi</span>
+                            <span>✅ Active — 15 schools completed</span>
+                        </div>
+                    </article>
 
-        <section class="section">
-            <h2 class="section-title">How to join</h2>
-            <ul class="feature-list">
-                <li>Attend neighborhood planning sessions.</li>
-                <li>Volunteer with a project team.</li>
-                <li>Invite a friend to our community events.</li>
-            </ul>
-            <a class="button" href="contact.html">Share an idea</a>
-        </section>
+                    <!-- Project 2 -->
+                    <article class="card">
+                        <div class="card-image">Recycling Hub</div>
+                        <h3>Waste to Wealth</h3>
+                        <p>Community recycling hubs that sort, process, and sell recyclable materials. Residents earn income from waste while reducing landfill volume. Includes composting stations for organic waste.</p>
+                        <div class="card-meta">
+                            <span>📍 Effia-Kwesimintsim</span>
+                            <span>✅ Active — 4 hubs operational</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="card">
+                        <div class="card-image">Tree Planting Drive</div>
+                        <h3>Green Canopy Initiative</h3>
+                        <p>Mass tree-planting campaign targeting 10,000 trees by 2028. Focus areas include school compounds, market areas, and degraded land. Engages youth volunteers and local chiefs.</p>
+                        <div class="card-meta">
+                            <span>📍 Shama &amp; Ahanta West</span>
+                            <span>🔄 Ongoing — 6,200 trees planted</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="card">
+                        <div class="card-image">Water Filtration System</div>
+                        <h3>Clean Water Access</h3>
+                        <p>Providing affordable water filtration units to households in communities without reliable piped water. Partnered with local health services for water quality monitoring.</p>
+                        <div class="card-meta">
+                            <span>📍 Nzema East</span>
+                            <span>✅ Active — 320 households served</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="card">
+                        <div class="card-image">Climate Education Workshop</div>
+                        <h3>Climate Awareness in Schools</h3>
+                        <p>Curriculum-aligned workshops for JHS and SHS students on climate science, adaptation, and practical sustainability habits. Teachers receive training materials and follow-up support.</p>
+                        <div class="card-meta">
+                            <span>📍 Takoradi &amp; Tarkwa</span>
+                            <span>✅ Active — 2,800 students reached</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="card">
+                        <div class="card-image">Community Clean-Up</div>
+                        <h3>Neighborhood Cleanup Saturdays</h3>
+                        <p>Monthly organized community clean-ups targeting drains, beaches, and public spaces. Combines sanitation with environmental awareness campaigns and rewards for active participation.</p>
+                        <div class="card-meta">
+                            <span>📍 Western Region (all districts)</span>
+                            <span>🔄 Recurring — monthly since 2020</span>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Want to Propose a Project?</h2>
+                <p class="section-subtitle">We welcome ideas from community members. If you see an environmental challenge in your neighborhood, reach out and let's work on a solution together.</p>
+                <div class="btn-group">
+                    <a class="btn" href="contact.html">Contact Us</a>
+                    <a class="btn-secondary" href="volunteer.html">Volunteer</a>
+                </div>
+            </section>
+        </main>
 
         <footer class="footer">
             <div class="footer-grid">
                 <div class="footer-col">
                     <h4>Neighborhood Action for Change</h4>
-                    <p>Community-first work that helps neighborhoods thrive with approachable programs and local support.</p>
+                    <p>A community-driven NGO focused on environmental sustainability, green energy, and climate awareness.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Quick links</h4>
+                    <h4>Quick Links</h4>
                     <a href="../index.html">Home</a>
                     <a href="about.html">About Us</a>
+                    <a href="volunteer.html">Volunteer</a>
                     <a href="contact.html">Contact</a>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>Email: hello@neighborhoodchange.org</p>
-                    <p>Phone: +1 (555) 123-4567</p>
+                    <h4>Contact Info</h4>
+                    <p>Email: info@nacghana.org</p>
+                    <p>Phone: +233 31 204 5678</p>
+                    <p>Location: Takoradi, Western Region, Ghana</p>
                 </div>
             </div>
-            <p class="footer-small">© 2026 Neighborhood Action for Change. Designed for community impact.</p>
+            <p class="footer-bottom">© 2026 Neighborhood Action for Change. All rights reserved. | TTU WebTech Mid-Semester Project</p>
         </footer>
     </div>
 </body>
 </html>
-

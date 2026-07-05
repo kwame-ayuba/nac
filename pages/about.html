@@ -1,22 +1,30 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us — Neighborhood Action for Change</title>
+    <meta name="description" content="Learn about NAC's history, mission, vision, core values, and leadership team.">
     <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
     <div class="page">
         <header class="site-header">
             <div class="site-brand">
-                <img src="../assets/logo.png" alt="Neighborhood Action for Change logo">
-                <div>
+                <img src="../assets/logo.png" alt="NAC Logo">
+                <div class="site-brand-text">
                     <h1>Neighborhood Action for Change</h1>
-                    <p>Community-led programs for safer, stronger neighborhoods.</p>
+                    <p>Community-led environmental programs</p>
                 </div>
             </div>
-            <nav class="site-nav">
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="site-nav" aria-label="Main navigation">
+                <label for="nav-toggle" class="nav-close-label" aria-label="Close menu"></label>
                 <a href="../index.html">Home</a>
                 <a href="about.html" class="active">About Us</a>
                 <a href="programs.html">Programs</a>
@@ -25,74 +33,155 @@
                 <a href="donate.html">Donate</a>
                 <a href="contact.html">Contact</a>
             </nav>
-      
+            <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
         </header>
 
-        <section class="hero">
-            <div>
-                <h2>About Neighborhood Action for Change</h2>
-                <p>We are an NGO focused on empowering neighbors through projects that improve safety, health, and community connection.</p>
-            </div>
-            <div class="hero-aside card-small">
-                <h3>Our values</h3>
-                <p>Inclusion, sustainable support, and neighborhood-led care shape every initiative we launch.</p>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2 class="section-title">Our mission</h2>
-            <p class="section-copy">To create welcoming and effective neighborhood-level programs that help families, youth, seniors, and volunteers thrive together. We bring people and resources together to build long-term community strength.</p>
-        </section>
-
-        <section class="section">
-            <h2 class="section-title">What drives us</h2>
-            <div class="grid grid-3">
-                <div class="card">
-                    <h3>Local leadership</h3>
-                    <p>Programs are shaped by residents and trusted neighborhood voices.</p>
+        <main>
+            <section class="hero">
+                <div>
+                    <h2>About Neighborhood Action for Change</h2>
+                    <p>Founded in 2018, NAC empowers communities to tackle environmental challenges through local leadership, practical programs, and sustainable solutions.</p>
                 </div>
-                <div class="card">
-                    <h3>Practical impact</h3>
-                    <p>We focus on real programs that support health, learning, and community safety.</p>
-                </div>
-                <div class="card">
-                    <h3>Trustworthy partnerships</h3>
-                    <p>We work with local organizations, volunteers, and donors to create dependable support networks.</p>
-                </div>
-            </div>
-        </section>
+                <aside class="hero-aside">
+                    <h3>Why We Exist</h3>
+                    <p>Too many neighborhoods lack access to clean energy, proper waste management, and environmental education. NAC bridges that gap through community-driven action.</p>
+                </aside>
+            </section>
 
-        <section class="section">
-            <h2 class="section-title">How we work</h2>
-            <ul class="feature-list">
-                <li>Collaborative planning with neighbors and community groups.</li>
-                <li>Clear, measurable program goals.</li>
-                <li>Accessible support across health, safety, and learning.</li>
-                <li>Volunteer-driven outreach and local leadership.</li>
-            </ul>
-        </section>
+            <!-- History -->
+            <section class="section">
+                <h2 class="section-title">Our History</h2>
+                <p class="section-subtitle">Neighborhood Action for Change was established in 2018 by a group of environmental science graduates and community organizers in Takoradi, Ghana. What began as weekend clean-up drives has grown into a multi-program NGO serving 25 communities across the Western Region. Over eight years, we have expanded from waste management into renewable energy, water &amp; sanitation, and climate education.</p>
+            </section>
+
+            <!-- Vision & Mission -->
+            <section class="section">
+                <div class="grid grid-2">
+                    <article class="card">
+                        <h3>Our Vision</h3>
+                        <p>A future where every neighborhood is environmentally sustainable, climate-resilient, and powered by community-led solutions.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Our Mission</h3>
+                        <p>To design and deliver practical environmental programs that empower residents, reduce waste, promote clean energy, and build climate awareness at the neighborhood level.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Core Values -->
+            <section class="section">
+                <h2 class="section-title">Core Values</h2>
+                <div class="grid grid-3">
+                    <div class="card">
+                        <h3>Community Ownership</h3>
+                        <p>Programs are designed with residents, not for them. Local voices lead every initiative.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Environmental Stewardship</h3>
+                        <p>We protect and restore natural resources for current and future generations.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Transparency</h3>
+                        <p>Open reporting, honest communication, and accountable use of donor and partner resources.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Innovation</h3>
+                        <p>We seek creative, low-cost, replicable solutions to environmental challenges.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Inclusion</h3>
+                        <p>Everyone — regardless of age, gender, or background — has a role in building sustainable communities.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Collaboration</h3>
+                        <p>Partnerships with government, academia, businesses, and other NGOs multiply our impact.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Objectives -->
+            <section class="section">
+                <h2 class="section-title">Our Objectives</h2>
+                <ul class="feature-list">
+                    <li>Expand access to renewable energy in under-served schools and community centers.</li>
+                    <li>Reduce neighborhood waste by 40% through recycling and composting programs.</li>
+                    <li>Educate 10,000 residents annually on climate change adaptation and mitigation.</li>
+                    <li>Plant 10,000 trees across 25 communities by 2028.</li>
+                    <li>Train and deploy 500 community environmental ambassadors each year.</li>
+                    <li>Partner with local government to improve water and sanitation infrastructure.</li>
+                </ul>
+            </section>
+
+            <!-- Leadership / Team Table -->
+            <section class="section">
+                <h2 class="section-title">Our Leadership Team</h2>
+                <p class="section-subtitle">Meet the people driving NAC's mission forward.</p>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Role</th>
+                            <th>Responsibility</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Dr. Esi Owusu</td>
+                            <td>Executive Director</td>
+                            <td>Overall strategy, partnerships, and organizational leadership</td>
+                        </tr>
+                        <tr>
+                            <td>Kofi Asante</td>
+                            <td>Programs Manager</td>
+                            <td>Design, implementation, and monitoring of all field programs</td>
+                        </tr>
+                        <tr>
+                            <td>Abena Mensah</td>
+                            <td>Volunteer Coordinator</td>
+                            <td>Volunteer recruitment, training, and community engagement</td>
+                        </tr>
+                        <tr>
+                            <td>Yaw Boateng</td>
+                            <td>Finance &amp; Admin Officer</td>
+                            <td>Budgeting, donor reporting, and office management</td>
+                        </tr>
+                        <tr>
+                            <td>Ama Darkwa</td>
+                            <td>Communications Lead</td>
+                            <td>Public relations, social media, and awareness campaigns</td>
+                        </tr>
+                        <tr>
+                            <td>Samuel Adjei</td>
+                            <td>Field Operations Officer</td>
+                            <td>On-the-ground coordination and community liaison</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
 
         <footer class="footer">
             <div class="footer-grid">
                 <div class="footer-col">
                     <h4>Neighborhood Action for Change</h4>
-                    <p>Community-first work that helps neighborhoods thrive with approachable programs and local support.</p>
+                    <p>A community-driven NGO focused on environmental sustainability, green energy, and climate awareness.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Quick links</h4>
+                    <h4>Quick Links</h4>
                     <a href="../index.html">Home</a>
                     <a href="programs.html">Programs</a>
+                    <a href="volunteer.html">Volunteer</a>
                     <a href="contact.html">Contact</a>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>Email: hello@neighborhoodchange.org</p>
-                    <p>Phone: +1 (555) 123-4567</p>
+                    <h4>Contact Info</h4>
+                    <p>Email: info@nacghana.org</p>
+                    <p>Phone: +233 31 204 5678</p>
+                    <p>Location: Takoradi, Western Region, Ghana</p>
                 </div>
             </div>
-            <p class="footer-small">© 2026 Neighborhood Action for Change. Designed for community impact.</p>
+            <p class="footer-bottom">© 2026 Neighborhood Action for Change. All rights reserved. | TTU WebTech Mid-Semester Project</p>
         </footer>
     </div>
 </body>
 </html>
-

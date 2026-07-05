@@ -1,22 +1,30 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Volunteer — Neighborhood Action for Change</title>
+    <meta name="description" content="Join NAC as a volunteer. Find opportunities in event support, wellness outreach, mentorship, and environmental programs.">
     <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
     <div class="page">
         <header class="site-header">
             <div class="site-brand">
-                <img src="../assets/logo.png" alt="Neighborhood Action for Change logo">
-                <div>
+                <img src="../assets/logo.png" alt="NAC Logo">
+                <div class="site-brand-text">
                     <h1>Neighborhood Action for Change</h1>
-                    <p>Community-led programs for safer, stronger neighborhoods.</p>
+                    <p>Community-led environmental programs</p>
                 </div>
             </div>
-            <nav class="site-nav">
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="site-nav" aria-label="Main navigation">
+                <label for="nav-toggle" class="nav-close-label" aria-label="Close menu"></label>
                 <a href="../index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="programs.html">Programs</a>
@@ -25,63 +33,132 @@
                 <a href="donate.html">Donate</a>
                 <a href="contact.html">Contact</a>
             </nav>
+            <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
         </header>
 
-        <section class="hero">
-            <div>
-                <h2>Volunteer with your neighborhood.</h2>
-                <p>Help run programs, support families, and create meaningful change in your community.</p>
-            </div>
-            <div class="hero-aside card-small">
-                <h3>Volunteer roles</h3>
-                <p>No matter your experience, there is a meaningful place for you in our neighborhood work.</p>
-            </div>
-        </section>
+        <main>
+            <section class="hero">
+                <div>
+                    <h2>Volunteer With Us</h2>
+                    <p>Make a real difference in your neighborhood. We offer meaningful volunteer roles for people of all backgrounds, ages, and skill levels.</p>
+                </div>
+                <aside class="hero-aside">
+                    <h3>3,500+ Volunteers</h3>
+                    <p>Join thousands of community members already contributing to cleaner, greener, stronger neighborhoods.</p>
+                </aside>
+            </section>
 
-        <section class="section">
-            <div class="grid grid-3">
-                <div class="card">
-                    <h3>Event support</h3>
-                    <p>Assist with planning, outreach, and coordination at community events.</p>
+            <!-- Volunteer Opportunities -->
+            <section class="section">
+                <h2 class="section-title">Volunteer Opportunities</h2>
+                <div class="grid grid-3">
+                    <article class="card">
+                        <h3>Tree Planting Drives</h3>
+                        <p>Help plant and maintain trees in schools, markets, and degraded areas. Perfect for groups and individuals.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Recycling Hub Support</h3>
+                        <p>Sort materials, educate community members, and help run our neighborhood recycling centers.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Climate Education</h3>
+                        <p>Assist in schools and community centers delivering workshops on sustainability and climate adaptation.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Community Clean-Ups</h3>
+                        <p>Join monthly neighborhood clean-ups targeting drains, beaches, and public spaces.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Event Coordination</h3>
+                        <p>Help plan and execute community events, awareness campaigns, and partner engagements.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Data &amp; Monitoring</h3>
+                        <p>Assist with program data collection, impact monitoring, and reporting for transparency.</p>
+                    </article>
                 </div>
-                <div class="card">
-                    <h3>Wellness outreach</h3>
-                    <p>Share information, connect residents to services, and build trusted relationships.</p>
-                </div>
-                <div class="card">
-                    <h3>Mentorship</h3>
-                    <p>Guide youth and neighbors through tutoring, skills sessions, and encouragement.</p>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <section class="section">
-            <h2 class="section-title">Join our volunteer team</h2>
-            <p class="section-copy">We welcome neighbors, students, and professionals who want to lend time and talents to community programs. Reach out and we will connect you to the right opportunity.</p>
-            <a class="button" href="contact.html">Become a Volunteer</a>
-        </section>
+            <!-- Registration Form -->
+            <section class="section">
+                <h2 class="section-title">Volunteer Registration</h2>
+                <p class="section-subtitle">Fill in the form below to sign up. We will match you with a program that fits your skills and availability.</p>
+                <div class="card">
+                    <form action="#" method="post">
+                        <div class="form-grid">
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="fullname">Full Name</label>
+                                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="email">Email Address</label>
+                                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" placeholder="e.g. +233 24 000 0000" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="age">Age</label>
+                                    <input type="number" id="age" name="age" min="16" max="80" placeholder="Your age" required>
+                                </div>
+                            </div>
+                            <div class="form-field">
+                                <label>Gender</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="gender" value="male" required> Male</label>
+                                    <label><input type="radio" name="gender" value="female"> Female</label>
+                                    <label><input type="radio" name="gender" value="other"> Other</label>
+                                </div>
+                            </div>
+                            <div class="form-field">
+                                <label for="skills">Skills / Interests</label>
+                                <textarea id="skills" name="skills" placeholder="Describe your skills, interests, or experience (e.g., teaching, gardening, data entry, physical fitness...)" rows="4"></textarea>
+                            </div>
+                            <div class="form-field">
+                                <label for="availability">Availability</label>
+                                <select id="availability" name="availability" required>
+                                    <option value="" disabled selected>Select your availability</option>
+                                    <option value="weekdays">Weekdays</option>
+                                    <option value="weekends">Weekends Only</option>
+                                    <option value="both">Both Weekdays &amp; Weekends</option>
+                                    <option value="flexible">Flexible / As Needed</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <input type="submit" value="Submit Registration">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
 
         <footer class="footer">
             <div class="footer-grid">
                 <div class="footer-col">
                     <h4>Neighborhood Action for Change</h4>
-                    <p>Community-first work that helps neighborhoods thrive with approachable programs and local support.</p>
+                    <p>A community-driven NGO focused on environmental sustainability, green energy, and climate awareness.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Quick links</h4>
+                    <h4>Quick Links</h4>
                     <a href="../index.html">Home</a>
                     <a href="about.html">About Us</a>
+                    <a href="programs.html">Programs</a>
                     <a href="contact.html">Contact</a>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>Email: hello@neighborhoodchange.org</p>
-                    <p>Phone: +1 (555) 123-4567</p>
+                    <h4>Contact Info</h4>
+                    <p>Email: info@nacghana.org</p>
+                    <p>Phone: +233 31 204 5678</p>
+                    <p>Location: Takoradi, Western Region, Ghana</p>
                 </div>
             </div>
-            <p class="footer-small">© 2026 Neighborhood Action for Change. Designed for community impact.</p>
+            <p class="footer-bottom">© 2026 Neighborhood Action for Change. All rights reserved. | TTU WebTech Mid-Semester Project</p>
         </footer>
     </div>
 </body>
 </html>
-

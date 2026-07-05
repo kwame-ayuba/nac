@@ -1,22 +1,30 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Neighborhood Action for Change</title>
+    <title>Neighborhood Action for Change — Community-Led Environmental Programs</title>
+    <meta name="description" content="Neighborhood Action for Change empowers communities through environmental sustainability, green energy, and climate awareness programs.">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <div class="page">
         <header class="site-header">
             <div class="site-brand">
-                <img src="assets/logo.png" alt="Neighborhood Action for Change logo">
-                <div>
+                <img src="assets/logo.png" alt="NAC Logo">
+                <div class="site-brand-text">
                     <h1>Neighborhood Action for Change</h1>
-                    <p>Community-led programs for safer, stronger neighborhoods.</p>
+                    <p>Community-led environmental programs</p>
                 </div>
             </div>
-            <nav class="site-nav">
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="site-nav" aria-label="Main navigation">
+                <label for="nav-toggle" class="nav-close-label" aria-label="Close menu"></label>
                 <a href="index.html" class="active">Home</a>
                 <a href="pages/about.html">About Us</a>
                 <a href="pages/programs.html">Programs</a>
@@ -25,81 +33,158 @@
                 <a href="pages/donate.html">Donate</a>
                 <a href="pages/contact.html">Contact</a>
             </nav>
+            <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
         </header>
 
-        <section class="hero">
-            <div>
-                <h2>Local action for safer, healthier, and stronger neighborhoods.</h2>
-                <p>Neighborhood Action for Change connects community members, partners, and volunteers to create practical programs that improve wellbeing across our neighborhood.</p>
-                <div class="site-actions">
-                    <a class="button" href="paged/contact.html">Get Involved</a>
-                </div>
-            </div>
-            <div class="hero-aside card-small">
-                <h3>Explore our pages</h3>
-                <p>Learn about the organization, review our programs, meet our volunteers, and see how you can support the work.</p>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2 class="section-title">What we do</h2>
-            <p class="section-copy">We design neighborhood programs that focus on safety, wellness, learning, and direct support. Our work is built around collaboration with local residents, service providers, and volunteers who want to create long-term positive change.</p>
-            <div class="grid grid-3">
-                <div class="card">
-                    <h3>Community programs</h3>
-                    <p>Educational workshops, health outreach, and safety initiatives designed with neighborhood input.</p>
-                </div>
-                <div class="card">
-                    <h3>Volunteer action</h3>
-                    <p>Meaningful volunteer roles for local people who want to support neighbors and build stronger community bonds.</p>
-                </div>
-                <div class="card">
-                    <h3>Support networks</h3>
-                    <p>Practical support for families, youth, and older adults by connecting them to resources and community care.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="section">
-            <div class="grid grid-2">
-                <div class="card">
-                    <h3>Ready to make a difference?</h3>
-                    <p>Whether you want to volunteer, donate, or learn more, we make it easy to join neighbor-led action.</p>
-                    <div class="site-actions" style="margin-top: 18px;">
-                        <a class="button" href="paged/volunteer.html">Volunteer</a>
-                        <a class="button-secondary" href="paged/donate.html">Support Us</a>
+        <!-- MAIN CONTENT -->
+        <main>
+            <!-- Hero / Banner Section -->
+            <section class="hero">
+                <div>
+                    <h2>Building Greener, Stronger Neighborhoods Together</h2>
+                    <p>We connect communities with sustainable solutions — from clean energy and waste management to environmental education and climate action. Join us in creating a healthier future for every neighborhood.</p>
+                    <div class="btn-group">
+                        <a class="btn" href="pages/volunteer.html">Get Involved</a>
+                        <a class="btn-secondary" href="pages/about.html">Learn More</a>
                     </div>
                 </div>
-                <div class="card">
-                    <h3>Stay connected</h3>
-                    <p>Reach out through our contact page to ask questions, suggest a program, or request a community visit.</p>
-                    <a class="button-secondary" href="paged/contact.html">Contact Us</a>
-                </div>
-            </div>
-        </section>
+                <aside class="hero-aside">
+                    <h3>Our Focus Areas</h3>
+                    <p>Environmental sustainability, renewable energy, waste management, water &amp; sanitation, climate awareness, and community development.</p>
+                </aside>
+            </section>
 
+            <!-- Brief Introduction -->
+            <section class="section">
+                <h2 class="section-title">Who We Are</h2>
+                <p class="section-subtitle">Neighborhood Action for Change (NAC) is a community-driven NGO that empowers local residents to take ownership of environmental challenges. We design practical programs that deliver measurable impact in neighborhoods across the region.</p>
+            </section>
+
+            <!-- Statistics / Achievements -->
+            <section class="section">
+                <h2 class="section-title">Our Impact in Numbers</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">12+</div>
+                        <div class="stat-label">Active Programs</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3,500+</div>
+                        <div class="stat-label">Volunteers</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">25</div>
+                        <div class="stat-label">Communities Served</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8 yrs</div>
+                        <div class="stat-label">Of Service</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Projects -->
+            <section class="section">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A selection of our current initiatives making real change on the ground.</p>
+                <div class="grid grid-3">
+                    <article class="card">
+                        <div class="card-image">Solar Panel Installation</div>
+                        <h3>Solar for Schools</h3>
+                        <p>Installing solar panels in under-resourced schools to reduce energy costs and teach students about renewable energy.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">Recycling Program</div>
+                        <h3>Waste to Wealth</h3>
+                        <p>Turning community waste into income through recycling hubs, composting stations, and upcycling workshops.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-image">Tree Planting</div>
+                        <h3>Green Canopy Initiative</h3>
+                        <p>Planting 10,000 trees across neighborhoods to fight urban heat, improve air quality, and create green spaces.</p>
+                    </article>
+                </div>
+                <div class="btn-group">
+                    <a class="btn-secondary" href="pages/programs.html">View All Programs →</a>
+                </div>
+            </section>
+
+            <!-- Testimonials / Success Stories -->
+            <section class="section">
+                <h2 class="section-title">What People Say</h2>
+                <div class="grid grid-2">
+                    <article class="testimonial-card">
+                        <p>NAC transformed our school's energy costs by 60%. The students now understand sustainability firsthand and take pride in their solar-powered classrooms.</p>
+                        <cite>— Ama Serwaa, Headteacher, Takoradi Model School</cite>
+                    </article>
+                    <article class="testimonial-card">
+                        <p>Volunteering with NAC's recycling program gave me real skills and purpose. I now run my own small recycling business thanks to their training.</p>
+                        <cite>— Kwame Mensah, Community Volunteer</cite>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Partners / Sponsors -->
+            <section class="section">
+                <h2 class="section-title">Our Partners &amp; Sponsors</h2>
+                <p class="section-subtitle">We are grateful to work alongside organizations that share our vision for sustainable communities.</p>
+                <div class="partners-grid">
+                    <div class="partner-item">GreenTech Ghana</div>
+                    <div class="partner-item">EcoFund Africa</div>
+                    <div class="partner-item">UNDP Ghana</div>
+                    <div class="partner-item">SolarAid West</div>
+                    <div class="partner-item">CleanCity NGO</div>
+                    <div class="partner-item">TTU Research</div>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+            <section class="section">
+                <div class="grid grid-2">
+                    <div class="card">
+                        <h3>Ready to Make a Difference?</h3>
+                        <p>Whether you volunteer, donate, or spread the word — every action counts toward a greener neighborhood.</p>
+                        <div class="btn-group">
+                            <a class="btn" href="pages/volunteer.html">Volunteer</a>
+                            <a class="btn-secondary" href="pages/donate.html">Support Us</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Stay Connected</h3>
+                        <p>Reach out to ask questions, propose a project, or request a community workshop. We'd love to hear from you.</p>
+                        <div class="btn-group">
+                            <a class="btn-secondary" href="pages/contact.html">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
         <footer class="footer">
             <div class="footer-grid">
                 <div class="footer-col">
                     <h4>Neighborhood Action for Change</h4>
-                    <p>Community-first work that helps neighborhoods thrive with approachable programs and local support.</p>
+                    <p>A community-driven NGO focused on environmental sustainability, green energy, and climate awareness in local neighborhoods.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Quick links</h4>
+                    <h4>Quick Links</h4>
                     <a href="index.html">Home</a>
                     <a href="pages/about.html">About Us</a>
                     <a href="pages/programs.html">Programs</a>
+                    <a href="pages/volunteer.html">Volunteer</a>
+                    <a href="pages/donate.html">Donate</a>
                     <a href="pages/contact.html">Contact</a>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>Email: info@neighborhoodchange.org</p>
-                    <p>Phone: +1 (555) 123-4567</p>
+                    <h4>Contact Info</h4>
+                    <p>Email: info@nacghana.org</p>
+                    <p>Phone: +233 31 204 5678</p>
+                    <p>Location: Takoradi, Western Region, Ghana</p>
                 </div>
             </div>
-            <p class="footer-small">© 2026 Neighborhood Action for Change. Designed for community impact.</p>
+            <p class="footer-bottom">© 2026 Neighborhood Action for Change. All rights reserved. | TTU WebTech Mid-Semester Project</p>
         </footer>
     </div>
 </body>
 </html>
-

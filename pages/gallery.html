@@ -1,22 +1,30 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gallery — Neighborhood Action for Change</title>
+    <meta name="description" content="See photos and highlights from NAC's community programs, events, and volunteer activities.">
     <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
     <div class="page">
         <header class="site-header">
             <div class="site-brand">
-                <img src="../assets/logo.png" alt="Neighborhood Action for Change logo">
-                <div>
+                <img src="../assets/logo.png" alt="NAC Logo">
+                <div class="site-brand-text">
                     <h1>Neighborhood Action for Change</h1>
-                    <p>Community-led programs for safer, stronger neighborhoods.</p>
+                    <p>Community-led environmental programs</p>
                 </div>
             </div>
-            <nav class="site-nav">
+            <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="site-nav" aria-label="Main navigation">
+                <label for="nav-toggle" class="nav-close-label" aria-label="Close menu"></label>
                 <a href="../index.html">Home</a>
                 <a href="about.html">About Us</a>
                 <a href="programs.html">Programs</a>
@@ -25,51 +33,71 @@
                 <a href="donate.html">Donate</a>
                 <a href="contact.html">Contact</a>
             </nav>
+            <label for="nav-toggle" class="nav-overlay" aria-hidden="true"></label>
         </header>
 
-        <section class="hero">
-            <div>
-                <h2>Gallery of our neighborhood programs</h2>
-                <p>Snapshots of past events, community gatherings, and the people that power our work.</p>
-            </div>
-            <div class="hero-aside card-small">
-                <h3>See the impact</h3>
-                <p>Each gallery block highlights a story in our neighborhood action journey.</p>
-            </div>
-        </section>
+        <main>
+            <section class="hero">
+                <div>
+                    <h2>Our Gallery</h2>
+                    <p>Visual highlights from our programs, community events, volunteer drives, and environmental campaigns across the Western Region.</p>
+                </div>
+                <aside class="hero-aside">
+                    <h3>Capturing Impact</h3>
+                    <p>Each image represents a story of community-led change and environmental progress.</p>
+                </aside>
+            </section>
 
-        <section class="section">
-            <div class="gallery-grid">
-                <div class="gallery-item">Community event</div>
-                <div class="gallery-item">Wellness outreach</div>
-                <div class="gallery-item">Volunteer training</div>
-                <div class="gallery-item">Youth mentorship</div>
-                <div class="gallery-item">Neighborhood clean-up</div>
-                <div class="gallery-item">Local workshop</div>
-            </div>
-        </section>
+            <section class="section">
+                <h2 class="section-title">Program Activities</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">Solar Panel Installation at Takoradi Model School</div>
+                    <div class="gallery-item">Community Recycling Hub — Effia</div>
+                    <div class="gallery-item">Tree Planting Drive — Shama District</div>
+                    <div class="gallery-item">Water Filtration Unit Delivery</div>
+                    <div class="gallery-item">Climate Workshop — Fijai SHS</div>
+                    <div class="gallery-item">Monthly Beach Clean-Up — Takoradi</div>
+                    <div class="gallery-item">Volunteer Training Session</div>
+                    <div class="gallery-item">Community Town Hall Meeting</div>
+                    <div class="gallery-item">Youth Environmental Ambassadors</div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">Events &amp; Outreach</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">World Environment Day 2025 Celebration</div>
+                    <div class="gallery-item">Partners Meet — GreenTech Ghana</div>
+                    <div class="gallery-item">School Awareness Campaign</div>
+                    <div class="gallery-item">Donor Appreciation Event</div>
+                    <div class="gallery-item">Community Festival — Green Living</div>
+                    <div class="gallery-item">NAC Annual General Meeting</div>
+                </div>
+            </section>
+        </main>
 
         <footer class="footer">
             <div class="footer-grid">
                 <div class="footer-col">
                     <h4>Neighborhood Action for Change</h4>
-                    <p>Community-first work that helps neighborhoods thrive with approachable programs and local support.</p>
+                    <p>A community-driven NGO focused on environmental sustainability, green energy, and climate awareness.</p>
                 </div>
                 <div class="footer-col">
-                    <h4>Quick links</h4>
+                    <h4>Quick Links</h4>
                     <a href="../index.html">Home</a>
+                    <a href="about.html">About Us</a>
                     <a href="programs.html">Programs</a>
                     <a href="contact.html">Contact</a>
                 </div>
                 <div class="footer-col">
-                    <h4>Contact</h4>
-                    <p>Email: hello@neighborhoodchange.org</p>
-                    <p>Phone: +1 (555) 123-4567</p>
+                    <h4>Contact Info</h4>
+                    <p>Email: info@nacghana.org</p>
+                    <p>Phone: +233 31 204 5678</p>
+                    <p>Location: Takoradi, Western Region, Ghana</p>
                 </div>
             </div>
-            <p class="footer-small">© 2026 Neighborhood Action for Change. Designed for community impact.</p>
+            <p class="footer-bottom">© 2026 Neighborhood Action for Change. All rights reserved. | TTU WebTech Mid-Semester Project</p>
         </footer>
     </div>
 </body>
 </html>
-
